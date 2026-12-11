@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Lufot Türkiye Terapi Açık Verisi (Lufot Turkey Therapy Open Dataset)"
+message: "Bu açık veri setini çalışmanızda kullanırsanız lütfen aşağıdaki şekilde atıf yapın."
+type: dataset
+authors:
+  - name: "Lufot"
+    website: "https://lufot.com"
+date-released: "2026-12-11"
+version: "1.0.0"
+license: CC-BY-4.0
+url: "https://lufot.com/terapi/veriler"
+repository-code: "https://github.com/latuzu/lufot-turkiye-terapi-acik-veri"
+keywords:
+  - open-data
+  - turkey
+  - psychotherapy
+  - mental-health
+  - session-fees
+  - cc-by-4.0

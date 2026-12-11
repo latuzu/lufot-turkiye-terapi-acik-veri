@@ -1,0 +1,205 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-11T14:29:25.747Z",
+  "source": {
+    "name": "Lufot Verileri",
+    "url": "https://lufot.com/terapi/veriler",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "citation": "Lufot Verileri (2026-12-11), https://lufot.com/terapi/veriler",
+    "scopeNote": "Lufot'ta listelenen doğrulanmış terapistlerin ilan ettiği ücretler, doğrulama kayıtları ve platform içi talep/teklif özetleridir. Türkiye geneli araştırması değildir."
+  },
+  "supply": {
+    "verifiedTherapists": 240,
+    "rejectedApplications": 8,
+    "rejectionRatePercent": 3,
+    "onlineTherapists": 238,
+    "inPersonCityCount": 24
+  },
+  "sessionFeesTry": {
+    "overall": {
+      "therapistCount": 225,
+      "medianTry": 1800,
+      "lowestTry": 700,
+      "highestTry": 6000
+    },
+    "online": {
+      "therapistCount": 225,
+      "medianTry": 1800,
+      "lowestTry": 700,
+      "highestTry": 6000
+    },
+    "byExperienceYears": {
+      "0-4": {
+        "therapistCount": 161,
+        "medianTry": 1500,
+        "lowestTry": 700,
+        "highestTry": 5000
+      },
+      "5-9": {
+        "therapistCount": 48,
+        "medianTry": 2000,
+        "lowestTry": 950,
+        "highestTry": 4000
+      },
+      "10+": {
+        "therapistCount": 15,
+        "medianTry": 2000,
+        "lowestTry": 1500,
+        "highestTry": 6000
+      }
+    },
+    "byCity": [
+      {
+        "city": "İstanbul",
+        "therapistCount": 56,
+        "medianTry": 2000,
+        "lowestTry": 1000,
+        "highestTry": 4000
+      },
+      {
+        "city": "Ankara",
+        "therapistCount": 37,
+        "medianTry": 1500,
+        "lowestTry": 1000,
+        "highestTry": 3500
+      },
+      {
+        "city": "İzmir",
+        "therapistCount": 13,
+        "medianTry": 1500,
+        "lowestTry": 900,
+        "highestTry": 3000
+      },
+      {
+        "city": "Antalya",
+        "therapistCount": 10,
+        "medianTry": 1900,
+        "lowestTry": 1000,
+        "highestTry": 5000
+      },
+      {
+        "city": "Hatay",
+        "therapistCount": 7,
+        "medianTry": 2200,
+        "lowestTry": 1500,
+        "highestTry": 6000
+      },
+      {
+        "city": "Mersin",
+        "therapistCount": 7,
+        "medianTry": 1500,
+        "lowestTry": 1000,
+        "highestTry": 2498
+      },
+      {
+        "city": "Adana",
+        "therapistCount": 6,
+        "medianTry": 2000,
+        "lowestTry": 1000,
+        "highestTry": 2500
+      },
+      {
+        "city": "Kocaeli",
+        "therapistCount": 5,
+        "medianTry": 2000,
+        "lowestTry": 1000,
+        "highestTry": 3500
+      },
+      {
+        "city": "Konya",
+        "therapistCount": 4,
+        "medianTry": 1675,
+        "lowestTry": 1000,
+        "highestTry": 3000
+      },
+      {
+        "city": "Amasya",
+        "therapistCount": 3,
+        "medianTry": 1800,
+        "lowestTry": 1000,
+        "highestTry": 2500
+      },
+      {
+        "city": "Bursa",
+        "therapistCount": 3,
+        "medianTry": 1500,
+        "lowestTry": 1500,
+        "highestTry": 1500
+      },
+      {
+        "city": "Denizli",
+        "therapistCount": 3,
+        "medianTry": 1500,
+        "lowestTry": 1000,
+        "highestTry": 5500
+      },
+      {
+        "city": "Kahramanmaraş",
+        "therapistCount": 3,
+        "medianTry": 1500,
+        "lowestTry": 1500,
+        "highestTry": 2000
+      },
+      {
+        "city": "Aydın",
+        "therapistCount": 2,
+        "medianTry": 1350,
+        "lowestTry": 700,
+        "highestTry": 2000
+      },
+      {
+        "city": "Bolu",
+        "therapistCount": 2,
+        "medianTry": 1750,
+        "lowestTry": 1500,
+        "highestTry": 2000
+      },
+      {
+        "city": "Çanakkale",
+        "therapistCount": 2,
+        "medianTry": 2250,
+        "lowestTry": 1500,
+        "highestTry": 3000
+      },
+      {
+        "city": "Gaziantep",
+        "therapistCount": 2,
+        "medianTry": 1750,
+        "lowestTry": 1500,
+        "highestTry": 2000
+      },
+      {
+        "city": "Sakarya",
+        "therapistCount": 2,
+        "medianTry": 2000,
+        "lowestTry": 2000,
+        "highestTry": 2000
+      },
+      {
+        "city": "Samsun",
+        "therapistCount": 2,
+        "medianTry": 2250,
+        "lowestTry": 2000,
+        "highestTry": 2500
+      }
+    ]
+  },
+  "demand": {
+    "windowDays": 60,
+    "topicsWindowDays": 90,
+    "publishedAds": 129,
+    "adsWithOffers": 105,
+    "offerCoveragePercent": 81,
+    "within24hOfferPercent": 70,
+    "medianFirstOfferHours": 0.6,
+    "avgOffersPerMatchedAd": 3.7,
+    "topRequestedTopics": [
+      "Anksiyete",
+      "İlişki Sorunları",
+      "Aile Sorunları",
+      "Stres Yönetimi",
+      "Depresyon"
+    ]
+  }
+}
