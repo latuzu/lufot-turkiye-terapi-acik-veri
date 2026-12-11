@@ -7,6 +7,7 @@ authors:
     website: "https://lufot.com"
 date-released: "2026-12-11"
 version: "1.0.0"
+doi: "10.5281/zenodo.25095008"
 license: CC-BY-4.0
 url: "https://lufot.com/terapi/veriler"
 repository-code: "https://github.com/latuzu/lufot-turkiye-terapi-acik-veri"

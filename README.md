@@ -1,5 +1,8 @@
 # Lufot Türkiye Terapi Açık Verisi (CC BY 4.0)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25095008.svg)](https://doi.org/10.5281/zenodo.25095008)
+
+
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Canlı Rapor](https://img.shields.io/badge/Canl%C4%B1%20Rapor-lufot.com%2Fterapi%2Fveriler-0f766e)](https://lufot.com/terapi/veriler)
 [![JSON API](https://img.shields.io/badge/Canl%C4%B1%20JSON-veri.json-1d4ed8)](https://lufot.com/terapi/veriler/veri.json)
