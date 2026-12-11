@@ -17,6 +17,10 @@
 
 ---
 
+### Arşiv & Çapraz Kaynaklar / Archives
+- **Zenodo (CERN DOI):** [10.5281/zenodo.25095008](https://doi.org/10.5281/zenodo.25095008) ([zenodo.org/records/25095008](https://zenodo.org/records/25095008))
+- **Kaggle Open Dataset:** [kaggle.com/datasets/lufotcom/trkiye-terapi-seans-cretleri-lufot-2026](https://www.kaggle.com/datasets/lufotcom/trkiye-terapi-seans-cretleri-lufot-2026)
+
 ## Özet Anlık Görüntü (2026-12-11)
 
 | Gösterge | Değer |
